@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="One-Button &quot;It Works On My Machine&quot; Stamp">
+  <rect width="400" height="300" fill="#d8c2ff"></rect>
+  <circle cx="48" cy="252" r="10" fill="#ffffff" stroke="#161616" stroke-width="3"></circle>
+  <circle cx="356" cy="48" r="14" fill="#ffffff" stroke="#161616" stroke-width="3.5"></circle>
+  <rect x="330" y="242" width="22" height="22" rx="4" fill="#161616" transform="rotate(14 341 253)"></rect>
+  <ellipse cx="200" cy="256" rx="112" ry="14" fill="#161616" opacity="0.14"></ellipse>
+  
+    <g transform="translate(200 154)">
+      <circle cx="0" cy="-64" r="24" fill="#ff6238" stroke="#161616" stroke-width="6"></circle>
+      <rect x="-18" y="-44" width="36" height="54" rx="8" fill="#ffffff" stroke="#161616" stroke-width="6"></rect>
+      <rect x="-78" y="8" width="156" height="36" rx="10" fill="#161616" transform="translate(6 6)"></rect>
+      <rect x="-78" y="8" width="156" height="36" rx="10" fill="#ffe156" stroke="#161616" stroke-width="6"></rect>
+      <rect x="-66" y="44" width="132" height="18" rx="6" fill="#161616"></rect>
+      <rect x="-54" y="68" width="108" height="12" rx="4" fill="#ff6238" stroke="#161616" stroke-width="3.5"></rect>
+    </g>
+  <rect x="18" y="18" width="58" height="28" rx="14" fill="#ffffff" stroke="#161616" stroke-width="3"></rect>
+  <text x="47" y="37" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#161616">#23</text>
+</svg>

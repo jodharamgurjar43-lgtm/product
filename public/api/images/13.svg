@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Monday-Resistant Slippers">
+  <rect width="400" height="300" fill="#ffd6a5"></rect>
+  <circle cx="48" cy="252" r="10" fill="#ffffff" stroke="#161616" stroke-width="3"></circle>
+  <circle cx="356" cy="48" r="14" fill="#ffffff" stroke="#161616" stroke-width="3.5"></circle>
+  <rect x="330" y="242" width="22" height="22" rx="4" fill="#161616" transform="rotate(14 341 253)"></rect>
+  <ellipse cx="200" cy="256" rx="112" ry="14" fill="#161616" opacity="0.14"></ellipse>
+  
+    <g transform="translate(200 156)">
+      <ellipse cx="0" cy="40" rx="108" ry="38" fill="#161616" transform="translate(6 6)"></ellipse>
+      <ellipse cx="0" cy="40" rx="108" ry="38" fill="#ffffff" stroke="#161616" stroke-width="6"></ellipse>
+      <path d="M-104 34 C-102 -36 -28 -58 24 -36 C56 -22 72 6 70 36 Z" fill="#ff6238" stroke="#161616" stroke-width="6" stroke-linejoin="round"></path>
+      <circle cx="-26" cy="-4" r="14" fill="#ffe156" stroke="#161616" stroke-width="4"></circle>
+      <circle cx="20" cy="8" r="10" fill="#7bf1a8" stroke="#161616" stroke-width="4"></circle>
+      <path d="M-70 -18 C-40 -34 2 -32 28 -14" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"></path>
+    </g>
+  <rect x="18" y="18" width="58" height="28" rx="14" fill="#ffffff" stroke="#161616" stroke-width="3"></rect>
+  <text x="47" y="37" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#161616">#13</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Tactical Nap Blanket (Office Edition)">
+  <rect width="400" height="300" fill="#7bf1a8"></rect>
+  <circle cx="48" cy="252" r="10" fill="#ffffff" stroke="#161616" stroke-width="3"></circle>
+  <circle cx="356" cy="48" r="14" fill="#ffffff" stroke="#161616" stroke-width="3.5"></circle>
+  <rect x="330" y="242" width="22" height="22" rx="4" fill="#161616" transform="rotate(14 341 253)"></rect>
+  <ellipse cx="200" cy="256" rx="112" ry="14" fill="#161616" opacity="0.14"></ellipse>
+  
+    <g transform="translate(200 150)">
+      <rect x="-92" y="-12" width="184" height="90" rx="16" fill="#161616" transform="translate(6 6)"></rect>
+      <rect x="-92" y="-12" width="184" height="90" rx="16" fill="#ffffff" stroke="#161616" stroke-width="6"></rect>
+      <line x1="-92" y1="18" x2="92" y2="18" stroke="#161616" stroke-width="4"></line>
+      <line x1="-92" y1="48" x2="92" y2="48" stroke="#161616" stroke-width="4"></line>
+      <line x1="-30" y1="-12" x2="-30" y2="78" stroke="#161616" stroke-width="4"></line>
+      <line x1="30" y1="-12" x2="30" y2="78" stroke="#161616" stroke-width="4"></line>
+      <rect x="-24" y="24" width="48" height="18" rx="4" fill="#ffe156"></rect>
+      <rect x="36" y="-6" width="48" height="18" rx="4" fill="#7bf1a8"></rect>
+      <path d="M-64 -32 h28 l-28 28 h28" fill="none" stroke="#161616" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path>
+      <path d="M-12 -58 h36 l-36 36 h36" fill="none" stroke="#ff6238" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path>
+      <path d="M46 -84 h40 l-40 40 h40" fill="none" stroke="#161616" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path>
+    </g>
+  <rect x="18" y="18" width="58" height="28" rx="14" fill="#ffffff" stroke="#161616" stroke-width="3"></rect>
+  <text x="47" y="37" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#161616">#04</text>
+</svg>

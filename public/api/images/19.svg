@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Folding Chair of Sudden Philosophy">
+  <rect width="400" height="300" fill="#ffd6a5"></rect>
+  <circle cx="48" cy="252" r="10" fill="#ffffff" stroke="#161616" stroke-width="3"></circle>
+  <circle cx="356" cy="48" r="14" fill="#ffffff" stroke="#161616" stroke-width="3.5"></circle>
+  <rect x="330" y="242" width="22" height="22" rx="4" fill="#161616" transform="rotate(14 341 253)"></rect>
+  <ellipse cx="200" cy="256" rx="112" ry="14" fill="#161616" opacity="0.14"></ellipse>
+  
+    <g transform="translate(200 156)">
+      <path d="M-66 -58 L-40 76 M58 -58 L32 76" stroke="#161616" stroke-width="10" stroke-linecap="round"></path>
+      <path d="M-40 76 L58 8 M32 76 L-66 8" stroke="#161616" stroke-width="7" stroke-linecap="round"></path>
+      <rect x="-74" y="-68" width="144" height="44" rx="10" fill="#ff6238" stroke="#161616" stroke-width="6"></rect>
+      <rect x="-80" y="0" width="156" height="22" rx="10" fill="#ffe156" stroke="#161616" stroke-width="6"></rect>
+      <circle cx="88" cy="-76" r="16" fill="#ffffff" stroke="#161616" stroke-width="4.5"></circle>
+      <text x="88" y="-69" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="22" fill="#161616">?</text>
+      <circle cx="58" cy="-54" r="6" fill="#ffffff" stroke="#161616" stroke-width="3"></circle>
+    </g>
+  <rect x="18" y="18" width="58" height="28" rx="14" fill="#ffffff" stroke="#161616" stroke-width="3"></rect>
+  <text x="47" y="37" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#161616">#19</text>
+</svg>

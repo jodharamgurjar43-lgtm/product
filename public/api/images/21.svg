@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Bark-to-English Translator Collar">
+  <rect width="400" height="300" fill="#ffb3d9"></rect>
+  <circle cx="48" cy="252" r="10" fill="#ffffff" stroke="#161616" stroke-width="3"></circle>
+  <circle cx="356" cy="48" r="14" fill="#ffffff" stroke="#161616" stroke-width="3.5"></circle>
+  <rect x="330" y="242" width="22" height="22" rx="4" fill="#161616" transform="rotate(14 341 253)"></rect>
+  <ellipse cx="200" cy="256" rx="112" ry="14" fill="#161616" opacity="0.14"></ellipse>
+  
+    <g transform="translate(200 156)">
+      <ellipse cx="0" cy="24" rx="46" ry="38" fill="#161616" transform="translate(6 6)"></ellipse>
+      <ellipse cx="0" cy="24" rx="46" ry="38" fill="#ffffff" stroke="#161616" stroke-width="6"></ellipse>
+      <circle cx="-54" cy="-22" r="20" fill="#ffffff" stroke="#161616" stroke-width="6"></circle>
+      <circle cx="-20" cy="-48" r="20" fill="#ffffff" stroke="#161616" stroke-width="6"></circle>
+      <circle cx="22" cy="-48" r="20" fill="#ffffff" stroke="#161616" stroke-width="6"></circle>
+      <circle cx="56" cy="-22" r="20" fill="#ffffff" stroke="#161616" stroke-width="6"></circle>
+      <rect x="34" y="-86" width="76" height="36" rx="12" fill="#ffe156" stroke="#161616" stroke-width="5"></rect>
+      <text x="72" y="-62" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="16" fill="#161616">WOOF!</text>
+    </g>
+  <rect x="18" y="18" width="58" height="28" rx="14" fill="#ffffff" stroke="#161616" stroke-width="3"></rect>
+  <text x="47" y="37" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#161616">#21</text>
+</svg>

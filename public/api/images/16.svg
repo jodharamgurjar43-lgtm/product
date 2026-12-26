@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Snooze-Proof Running Alarm Clock">
+  <rect width="400" height="300" fill="#7bf1a8"></rect>
+  <circle cx="48" cy="252" r="10" fill="#ffffff" stroke="#161616" stroke-width="3"></circle>
+  <circle cx="356" cy="48" r="14" fill="#ffffff" stroke="#161616" stroke-width="3.5"></circle>
+  <rect x="330" y="242" width="22" height="22" rx="4" fill="#161616" transform="rotate(14 341 253)"></rect>
+  <ellipse cx="200" cy="256" rx="112" ry="14" fill="#161616" opacity="0.14"></ellipse>
+  
+    <g transform="translate(200 152)">
+      <circle cx="-54" cy="-58" r="24" fill="#ff6238" stroke="#161616" stroke-width="6"></circle>
+      <circle cx="54" cy="-58" r="24" fill="#ff6238" stroke="#161616" stroke-width="6"></circle>
+      <circle cx="-54" cy="68" r="18" fill="#161616"></circle>
+      <circle cx="54" cy="68" r="18" fill="#161616"></circle>
+      <circle cx="0" cy="4" r="70" fill="#161616" transform="translate(6 6)"></circle>
+      <circle cx="0" cy="4" r="70" fill="#ffffff" stroke="#161616" stroke-width="6"></circle>
+      <line x1="0" y1="4" x2="0" y2="-36" stroke="#161616" stroke-width="8" stroke-linecap="round"></line>
+      <line x1="0" y1="4" x2="32" y2="20" stroke="#ff6238" stroke-width="8" stroke-linecap="round"></line>
+      <circle cx="0" cy="4" r="8" fill="#161616"></circle>
+      <path d="M-108 0 h-22 M-102 22 h-18 M-102 -22 h-18" stroke="#161616" stroke-width="6" stroke-linecap="round"></path>
+    </g>
+  <rect x="18" y="18" width="58" height="28" rx="14" fill="#ffffff" stroke="#161616" stroke-width="3"></rect>
+  <text x="47" y="37" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#161616">#16</text>
+</svg>

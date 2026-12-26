@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Bluetooth Toast Notification Toaster">
+  <rect width="400" height="300" fill="#a5d8ff"></rect>
+  <circle cx="48" cy="252" r="10" fill="#ffffff" stroke="#161616" stroke-width="3"></circle>
+  <circle cx="356" cy="48" r="14" fill="#ffffff" stroke="#161616" stroke-width="3.5"></circle>
+  <rect x="330" y="242" width="22" height="22" rx="4" fill="#161616" transform="rotate(14 341 253)"></rect>
+  <ellipse cx="200" cy="256" rx="112" ry="14" fill="#161616" opacity="0.14"></ellipse>
+  
+    <g transform="translate(200 156)">
+      <rect x="-46" y="-82" width="92" height="58" rx="16" fill="#f5c27b" stroke="#161616" stroke-width="6"></rect>
+      <path d="M-46 -64 A18 18 0 0 1 -28 -82 H28 A18 18 0 0 1 46 -64" fill="#e6a655"></path>
+      <rect x="-82" y="-26" width="164" height="92" rx="18" fill="#161616" transform="translate(6 6)"></rect>
+      <rect x="-82" y="-26" width="164" height="92" rx="18" fill="#ffffff" stroke="#161616" stroke-width="6"></rect>
+      <rect x="-56" y="-4" width="76" height="48" rx="8" fill="#161616"></rect>
+      <rect x="-50" y="2" width="64" height="36" rx="5" fill="#ffe156"></rect>
+      <circle cx="48" cy="20" r="16" fill="#ff6238" stroke="#161616" stroke-width="5"></circle>
+      <rect x="86" y="4" width="16" height="30" rx="5" fill="#161616"></rect>
+      <path d="M-16 -96 q-6 -14 0 -24 M8 -98 q6 -14 0 -24" fill="none" stroke="#161616" stroke-width="5" stroke-linecap="round"></path>
+      <path d="M72 -76 a22 22 0 0 1 20 18 M80 -88 a34 34 0 0 1 30 28" fill="none" stroke="#ff6238" stroke-width="5" stroke-linecap="round"></path>
+    </g>
+  <rect x="18" y="18" width="58" height="28" rx="14" fill="#ffffff" stroke="#161616" stroke-width="3"></rect>
+  <text x="47" y="37" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#161616">#02</text>
+</svg>

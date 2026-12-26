@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Gluten-Free Invisible Umbrella">
+  <rect width="400" height="300" fill="#d8c2ff"></rect>
+  <circle cx="48" cy="252" r="10" fill="#ffffff" stroke="#161616" stroke-width="3"></circle>
+  <circle cx="356" cy="48" r="14" fill="#ffffff" stroke="#161616" stroke-width="3.5"></circle>
+  <rect x="330" y="242" width="22" height="22" rx="4" fill="#161616" transform="rotate(14 341 253)"></rect>
+  <ellipse cx="200" cy="256" rx="112" ry="14" fill="#161616" opacity="0.14"></ellipse>
+  
+    <g transform="translate(200 148)">
+      <path d="M-86 12 A86 82 0 0 1 86 12 Q57 -8 28 12 Q0 -8 -28 12 Q-57 -8 -86 12 Z" fill="none" stroke="#161616" stroke-width="6" stroke-dasharray="12 8" stroke-linejoin="round"></path>
+      <line x1="0" y1="-70" x2="0" y2="66" stroke="#161616" stroke-width="8" stroke-linecap="round"></line>
+      <path d="M0 66 A18 18 0 0 1 -36 66" fill="none" stroke="#ff6238" stroke-width="8" stroke-linecap="round"></path>
+      <g fill="#a5d8ff" stroke="#161616" stroke-width="3.5">
+        <path d="M-46 28 c0 10 -12 18 -12 24 a12 12 0 0 0 24 0 c0 -6 -12 -14 -12 -24z"></path>
+        <path d="M44 20 c0 10 -12 18 -12 24 a12 12 0 0 0 24 0 c0 -6 -12 -14 -12 -24z"></path>
+      </g>
+    </g>
+  <rect x="18" y="18" width="58" height="28" rx="14" fill="#ffffff" stroke="#161616" stroke-width="3"></rect>
+  <text x="47" y="37" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#161616">#17</text>
+</svg>

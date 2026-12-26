@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Inflatable Traffic Cone Hat">
+  <rect width="400" height="300" fill="#ffb3d9"></rect>
+  <circle cx="48" cy="252" r="10" fill="#ffffff" stroke="#161616" stroke-width="3"></circle>
+  <circle cx="356" cy="48" r="14" fill="#ffffff" stroke="#161616" stroke-width="3.5"></circle>
+  <rect x="330" y="242" width="22" height="22" rx="4" fill="#161616" transform="rotate(14 341 253)"></rect>
+  <ellipse cx="200" cy="256" rx="112" ry="14" fill="#161616" opacity="0.14"></ellipse>
+  
+    <g transform="translate(200 154)">
+      <rect x="-88" y="48" width="176" height="24" rx="8" fill="#ff6238" stroke="#161616" stroke-width="6"></rect>
+      <polygon points="0,-82 62,50 -62,50" fill="#161616" transform="translate(6 4)"></polygon>
+      <polygon points="0,-82 62,50 -62,50" fill="#ff6238" stroke="#161616" stroke-width="6" stroke-linejoin="round"></polygon>
+      <polygon points="-24,-30 24,-30 36,-4 -36,-4" fill="#ffffff" stroke="#161616" stroke-width="5"></polygon>
+      <polygon points="-44,14 44,14 54,36 -54,36" fill="#ffffff" stroke="#161616" stroke-width="5"></polygon>
+    </g>
+  <rect x="18" y="18" width="58" height="28" rx="14" fill="#ffffff" stroke="#161616" stroke-width="3"></rect>
+  <text x="47" y="37" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#161616">#27</text>
+</svg>

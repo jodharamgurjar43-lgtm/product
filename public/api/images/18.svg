@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Spicy Ice Cube Tray">
+  <rect width="400" height="300" fill="#ffe156"></rect>
+  <circle cx="48" cy="252" r="10" fill="#ffffff" stroke="#161616" stroke-width="3"></circle>
+  <circle cx="356" cy="48" r="14" fill="#ffffff" stroke="#161616" stroke-width="3.5"></circle>
+  <rect x="330" y="242" width="22" height="22" rx="4" fill="#161616" transform="rotate(14 341 253)"></rect>
+  <ellipse cx="200" cy="256" rx="112" ry="14" fill="#161616" opacity="0.14"></ellipse>
+  
+    <g transform="translate(200 156)">
+      <g transform="rotate(-8)">
+        <rect x="-58" y="-58" width="116" height="116" rx="22" fill="#161616" transform="translate(6 6)"></rect>
+        <rect x="-58" y="-58" width="116" height="116" rx="22" fill="#a5d8ff" stroke="#161616" stroke-width="6"></rect>
+        <path d="M-38 -20 C-38 -36 -20 -42 -4 -42" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"></path>
+        <path d="M0 -30 C16 -8 28 6 28 24 A28 28 0 0 1 -28 24 C-28 10 -16 2 -10 -12 C-2 0 2 -18 0 -30 Z" fill="#ff6238" stroke="#161616" stroke-width="5" stroke-linejoin="round"></path>
+        <path d="M0 4 C10 14 14 22 14 30 A14 14 0 0 1 -14 30 C-14 22 -8 14 0 4 Z" fill="#ffe156"></path>
+      </g>
+    </g>
+  <rect x="18" y="18" width="58" height="28" rx="14" fill="#ffffff" stroke="#161616" stroke-width="3"></rect>
+  <text x="47" y="37" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#161616">#18</text>
+</svg>

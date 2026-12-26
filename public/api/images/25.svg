@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Tangle-Proof Earbuds (Lies Edition)">
+  <rect width="400" height="300" fill="#ffd6a5"></rect>
+  <circle cx="48" cy="252" r="10" fill="#ffffff" stroke="#161616" stroke-width="3"></circle>
+  <circle cx="356" cy="48" r="14" fill="#ffffff" stroke="#161616" stroke-width="3.5"></circle>
+  <rect x="330" y="242" width="22" height="22" rx="4" fill="#161616" transform="rotate(14 341 253)"></rect>
+  <ellipse cx="200" cy="256" rx="112" ry="14" fill="#161616" opacity="0.14"></ellipse>
+  
+    <g transform="translate(200 152)">
+      <path d="M-84 -42 C-18 -96 42 18 82 -34 C118 -80 62 76 -8 24 C-68 -20 -98 80 -12 72 C48 66 94 26 42 -4" fill="none" stroke="#161616" stroke-width="18" stroke-linecap="round"></path>
+      <path d="M-84 -42 C-18 -96 42 18 82 -34 C118 -80 62 76 -8 24 C-68 -20 -98 80 -12 72 C48 66 94 26 42 -4" fill="none" stroke="#ff6238" stroke-width="8" stroke-linecap="round"></path>
+      <circle cx="-84" cy="-42" r="14" fill="#ffffff" stroke="#161616" stroke-width="5"></circle>
+      <circle cx="42" cy="-4" r="14" fill="#ffffff" stroke="#161616" stroke-width="5"></circle>
+    </g>
+  <rect x="18" y="18" width="58" height="28" rx="14" fill="#ffffff" stroke="#161616" stroke-width="3"></rect>
+  <text x="47" y="37" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#161616">#25</text>
+</svg>

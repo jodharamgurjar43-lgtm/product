@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Silent Chip Bag (Prototype)">
+  <rect width="400" height="300" fill="#7bf1a8"></rect>
+  <circle cx="48" cy="252" r="10" fill="#ffffff" stroke="#161616" stroke-width="3"></circle>
+  <circle cx="356" cy="48" r="14" fill="#ffffff" stroke="#161616" stroke-width="3.5"></circle>
+  <rect x="330" y="242" width="22" height="22" rx="4" fill="#161616" transform="rotate(14 341 253)"></rect>
+  <ellipse cx="200" cy="256" rx="112" ry="14" fill="#161616" opacity="0.14"></ellipse>
+  
+    <g transform="translate(200 150)">
+      <path d="M-64 -76 L64 -76 L54 -48 L70 76 L-70 76 L-54 -48 Z" fill="#161616" transform="translate(6 6)"></path>
+      <path d="M-64 -76 L64 -76 L54 -48 L70 76 L-70 76 L-54 -48 Z" fill="#ffe156" stroke="#161616" stroke-width="6" stroke-linejoin="round"></path>
+      <rect x="-54" y="-50" width="108" height="18" fill="#ff6238" stroke="#161616" stroke-width="4"></rect>
+      <circle cx="0" cy="18" r="34" fill="#ffffff" stroke="#161616" stroke-width="5"></circle>
+      <path d="M-16 8 H-4 V-2 L14 18 L-4 38 V28 H-16 Z" fill="#161616" opacity="0.16"></path>
+      <path d="M-14 4 L14 32 M14 4 L-14 32" stroke="#ff6238" stroke-width="6" stroke-linecap="round"></path>
+    </g>
+  <rect x="18" y="18" width="58" height="28" rx="14" fill="#ffffff" stroke="#161616" stroke-width="3"></rect>
+  <text x="47" y="37" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#161616">#10</text>
+</svg>

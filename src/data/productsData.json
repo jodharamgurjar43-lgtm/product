@@ -1,0 +1,305 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Procrastination-Canceling Headphones",
+      "price": 129.99,
+      "category": "desk-survival",
+      "description": "Blocks out deadlines, emails, and your own inner voice reminding you about that spreadsheet.",
+      "stock": 14,
+      "rating": 4.9,
+      "image": "/api/images/1.svg"
+    },
+    {
+      "id": "2",
+      "title": "Bluetooth Toast Notification Toaster",
+      "price": 64.5,
+      "category": "kitchen-chaos",
+      "description": "Sends a push notification when your bread is ready and another passive-aggressive one when you ignore it.",
+      "stock": 8,
+      "rating": 4.3,
+      "image": "/api/images/2.svg"
+    },
+    {
+      "id": "3",
+      "title": "Emergency Snack Lockbox",
+      "price": 29,
+      "category": "kitchen-chaos",
+      "description": "Features a 6-digit PIN so strict that even 2 AM You cannot negotiate with 2 PM You.",
+      "stock": 22,
+      "rating": 4.7,
+      "image": "/api/images/3.svg"
+    },
+    {
+      "id": "4",
+      "title": "Tactical Nap Blanket (Office Edition)",
+      "price": 49.99,
+      "category": "sleep-tech",
+      "description": "Camouflaged to look like an open spreadsheet from 10 feet away during boring afternoon meetings.",
+      "stock": 11,
+      "rating": 4.8,
+      "image": "/api/images/4.svg"
+    },
+    {
+      "id": "5",
+      "title": "Left-Sock Teleportation Detector",
+      "price": 19.99,
+      "category": "home-mysteries",
+      "description": "Does not actually return lost socks, just plays dramatic violin music the moment one enters the dryer.",
+      "stock": 31,
+      "rating": 4.1,
+      "image": "/api/images/5.svg"
+    },
+    {
+      "id": "6",
+      "title": "Passive-Aggressive Coffee Mug",
+      "price": 16,
+      "category": "kitchen-chaos",
+      "description": "Changes color from jet black to screaming yellow whenever someone says \"Quick 5-minute sync.\"",
+      "stock": 42,
+      "rating": 4.9,
+      "image": "/api/images/6.svg"
+    },
+    {
+      "id": "7",
+      "title": "USB Pet Rock Pro Max",
+      "price": 39.99,
+      "category": "desk-survival",
+      "description": "Zero lag, zero subscriptions, 100% uptime. Just sits there judging your browser tabs in 4K.",
+      "stock": 19,
+      "rating": 4.6,
+      "image": "/api/images/7.svg"
+    },
+    {
+      "id": "8",
+      "title": "Anti-Reply-All Keyboard Guard",
+      "price": 14.95,
+      "category": "desk-survival",
+      "description": "A tiny steel cage that snaps shut over your Enter key before you accidentally email the entire company.",
+      "stock": 27,
+      "rating": 4.8,
+      "image": "/api/images/8.svg"
+    },
+    {
+      "id": "9",
+      "title": "Dramatic Exit Cape",
+      "price": 54,
+      "category": "wearable-regrets",
+      "description": "Engineered to billow majestically even inside an airless hallway with zero breeze.",
+      "stock": 6,
+      "rating": 4.5,
+      "image": "/api/images/9.svg"
+    },
+    {
+      "id": "10",
+      "title": "Silent Chip Bag (Prototype)",
+      "price": 12.5,
+      "category": "kitchen-chaos",
+      "description": "Finally lets you eat nachos during a stealth mission or a serious Zoom call. Still slightly crunchy.",
+      "stock": 0,
+      "rating": 4.4,
+      "image": "/api/images/10.svg"
+    },
+    {
+      "id": "11",
+      "title": "Wi-Fi Placebo Booster",
+      "price": 24.99,
+      "category": "home-mysteries",
+      "description": "Blinks three reassuring green lights so you feel emotionally supported while buffering at 144p.",
+      "stock": 18,
+      "rating": 3.9,
+      "image": "/api/images/11.svg"
+    },
+    {
+      "id": "12",
+      "title": "Executive Rubber Duck (Debug Edition)",
+      "price": 15.99,
+      "category": "desk-survival",
+      "description": "Wears a tiny tie, nods silently, and solves 80% of your bugs before you finish sentence two.",
+      "stock": 50,
+      "rating": 5,
+      "image": "/api/images/12.svg"
+    },
+    {
+      "id": "13",
+      "title": "Monday-Resistant Slippers",
+      "price": 34,
+      "category": "wearable-regrets",
+      "description": "Extra thick memory foam tested against cold kitchen tiles and the sudden realization that it is Tuesday tomorrow.",
+      "stock": 15,
+      "rating": 4.6,
+      "image": "/api/images/13.svg"
+    },
+    {
+      "id": "14",
+      "title": "Cat-Approved Cardboard Box Deluxe",
+      "price": 89,
+      "category": "pet-diplomacy",
+      "description": "Costs way more than it should, yet your cat will definitely ignore the $90 bed you put next to it.",
+      "stock": 9,
+      "rating": 4.9,
+      "image": "/api/images/14.svg"
+    },
+    {
+      "id": "15",
+      "title": "Solar-Powered Flashlight",
+      "price": 17.5,
+      "category": "outdoor-shenanigans",
+      "description": "Shines brightest at high noon when you absolutely do not need a flashlight.",
+      "stock": 23,
+      "rating": 3.4,
+      "image": "/api/images/15.svg"
+    },
+    {
+      "id": "16",
+      "title": "Snooze-Proof Running Alarm Clock",
+      "price": 44.99,
+      "category": "sleep-tech",
+      "description": "Sprints under the bed shrieking like an angry kettle until you solve long division.",
+      "stock": 7,
+      "rating": 4.2,
+      "image": "/api/images/16.svg"
+    },
+    {
+      "id": "17",
+      "title": "Gluten-Free Invisible Umbrella",
+      "price": 28,
+      "category": "outdoor-shenanigans",
+      "description": "Ultra-minimalist rain gear that protects 0% of your outfit while earning 100% curious stares.",
+      "stock": 0,
+      "rating": 2.9,
+      "image": "/api/images/17.svg"
+    },
+    {
+      "id": "18",
+      "title": "Spicy Ice Cube Tray",
+      "price": 13.99,
+      "category": "kitchen-chaos",
+      "description": "Just looks like a normal ice tray until you want to prank the roommate who steals your cold brew.",
+      "stock": 36,
+      "rating": 4.3,
+      "image": "/api/images/18.svg"
+    },
+    {
+      "id": "19",
+      "title": "Folding Chair of Sudden Philosophy",
+      "price": 59.99,
+      "category": "outdoor-shenanigans",
+      "description": "Immediately causes whoever sits in it to gaze at the clouds and ask if hotdogs are sandwiches.",
+      "stock": 10,
+      "rating": 4.7,
+      "image": "/api/images/19.svg"
+    },
+    {
+      "id": "20",
+      "title": "Emergency Compliment Dispenser",
+      "price": 22,
+      "category": "desk-survival",
+      "description": "Press the big button to print receipts like \"Nice git commit message, legend.\"",
+      "stock": 25,
+      "rating": 4.8,
+      "image": "/api/images/20.svg"
+    },
+    {
+      "id": "21",
+      "title": "Bark-to-English Translator Collar",
+      "price": 74.5,
+      "category": "pet-diplomacy",
+      "description": "Translates every bark accurately into either \"SQUIRREL!\", \"FEED ME!\", or \"WHO IS THAT?\"",
+      "stock": 12,
+      "rating": 4.5,
+      "image": "/api/images/21.svg"
+    },
+    {
+      "id": "22",
+      "title": "Weighted Blanket for Overthinking",
+      "price": 94.99,
+      "category": "sleep-tech",
+      "description": "Heavy enough to flatten both your blanket corners and that awkward wave from 2017.",
+      "stock": 13,
+      "rating": 4.9,
+      "image": "/api/images/22.svg"
+    },
+    {
+      "id": "23",
+      "title": "One-Button \"It Works On My Machine\" Stamp",
+      "price": 18,
+      "category": "desk-survival",
+      "description": "Self-inking stamp pre-loaded with bright orange regret for your next code review.",
+      "stock": 40,
+      "rating": 4.8,
+      "image": "/api/images/23.svg"
+    },
+    {
+      "id": "24",
+      "title": "Pocket-Sized Drama Spotlight",
+      "price": 26.5,
+      "category": "wearable-regrets",
+      "description": "Clip to your collar so everyone knows when you are about to share a very minor inconvenience.",
+      "stock": 16,
+      "rating": 4.4,
+      "image": "/api/images/24.svg"
+    },
+    {
+      "id": "25",
+      "title": "Tangle-Proof Earbuds (Lies Edition)",
+      "price": 21.99,
+      "category": "home-mysteries",
+      "description": "Guaranteed not to tangle until they spend exactly 11 seconds inside your jacket pocket.",
+      "stock": 29,
+      "rating": 3.7,
+      "image": "/api/images/25.svg"
+    },
+    {
+      "id": "26",
+      "title": "Avocado Ripeness Countdown Timer",
+      "price": 15,
+      "category": "kitchen-chaos",
+      "description": "Flashes green for exactly 4 minutes on Thursday afternoon before jumping straight to compost mode.",
+      "stock": 21,
+      "rating": 4.6,
+      "image": "/api/images/26.svg"
+    },
+    {
+      "id": "27",
+      "title": "Inflatable Traffic Cone Hat",
+      "price": 19.5,
+      "category": "wearable-regrets",
+      "description": "Instant high-visibility fashion for group photos, music festivals, and questionable dares.",
+      "stock": 14,
+      "rating": 4.2,
+      "image": "/api/images/27.svg"
+    },
+    {
+      "id": "28",
+      "title": "Zero-Calorie Cardboard Pizza Slice",
+      "price": 9.99,
+      "category": "pet-diplomacy",
+      "description": "Chewable decoy pizza that keeps pets busy while you guard the real pepperoni with your life.",
+      "stock": 33,
+      "rating": 4.5,
+      "image": "/api/images/28.svg"
+    },
+    {
+      "id": "29",
+      "title": "HDMI Cable That Knows It Is Upside Down",
+      "price": 16.99,
+      "category": "home-mysteries",
+      "description": "Still takes three tries to plug in, just like physics laws demand.",
+      "stock": 44,
+      "rating": 4,
+      "image": "/api/images/29.svg"
+    },
+    {
+      "id": "30",
+      "title": "Tiny Camping Tent for Your Phone",
+      "price": 31.5,
+      "category": "outdoor-shenanigans",
+      "description": "Gives your phone a peaceful weekend away from charging bricks and group chat drama.",
+      "stock": 17,
+      "rating": 4.7,
+      "image": "/api/images/30.svg"
+    }
+  ],
+  "total": 30
+}

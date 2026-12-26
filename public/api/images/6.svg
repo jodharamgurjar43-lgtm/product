@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Passive-Aggressive Coffee Mug">
+  <rect width="400" height="300" fill="#ffe156"></rect>
+  <circle cx="48" cy="252" r="10" fill="#ffffff" stroke="#161616" stroke-width="3"></circle>
+  <circle cx="356" cy="48" r="14" fill="#ffffff" stroke="#161616" stroke-width="3.5"></circle>
+  <rect x="330" y="242" width="22" height="22" rx="4" fill="#161616" transform="rotate(14 341 253)"></rect>
+  <ellipse cx="200" cy="256" rx="112" ry="14" fill="#161616" opacity="0.14"></ellipse>
+  
+    <g transform="translate(196 156)">
+      <path d="M56 -22 H86 A26 26 0 0 1 86 30 H56" fill="none" stroke="#161616" stroke-width="18"></path>
+      <path d="M56 -22 H86 A26 26 0 0 1 86 30 H56" fill="none" stroke="#ff6238" stroke-width="8"></path>
+      <rect x="-66" y="-42" width="128" height="114" rx="18" fill="#161616" transform="translate(6 6)"></rect>
+      <rect x="-66" y="-42" width="128" height="114" rx="18" fill="#161616" stroke="#161616" stroke-width="6"></rect>
+      <rect x="-50" y="-10" width="96" height="48" rx="8" fill="#ffe156" stroke="#161616" stroke-width="4"></rect>
+      <circle cx="-22" cy="10" r="6" fill="#161616"></circle>
+      <circle cx="18" cy="10" r="6" fill="#161616"></circle>
+      <path d="M-20 26 H16" stroke="#161616" stroke-width="5" stroke-linecap="round"></path>
+      <path d="M-28 -58 q-10 -16 0 -30 M0 -62 q-10 -16 0 -30 M28 -58 q-10 -16 0 -30" fill="none" stroke="#161616" stroke-width="6" stroke-linecap="round"></path>
+    </g>
+  <rect x="18" y="18" width="58" height="28" rx="14" fill="#ffffff" stroke="#161616" stroke-width="3"></rect>
+  <text x="47" y="37" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#161616">#06</text>
+</svg>

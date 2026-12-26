@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Tiny Camping Tent for Your Phone">
+  <rect width="400" height="300" fill="#ffe156"></rect>
+  <circle cx="48" cy="252" r="10" fill="#ffffff" stroke="#161616" stroke-width="3"></circle>
+  <circle cx="356" cy="48" r="14" fill="#ffffff" stroke="#161616" stroke-width="3.5"></circle>
+  <rect x="330" y="242" width="22" height="22" rx="4" fill="#161616" transform="rotate(14 341 253)"></rect>
+  <ellipse cx="200" cy="256" rx="112" ry="14" fill="#161616" opacity="0.14"></ellipse>
+  
+    <g transform="translate(200 156)">
+      <polygon points="0,-78 96,64 -96,64" fill="#161616" transform="translate(6 6)"></polygon>
+      <polygon points="0,-78 96,64 -96,64" fill="#ff6238" stroke="#161616" stroke-width="6" stroke-linejoin="round"></polygon>
+      <polygon points="0,-78 36,64 -36,64" fill="#ffffff" stroke="#161616" stroke-width="6" stroke-linejoin="round"></polygon>
+      <polygon points="0,-16 24,64 -24,64" fill="#161616"></polygon>
+      <rect x="-14" y="16" width="28" height="48" rx="4" fill="#a5d8ff" stroke="#161616" stroke-width="3.5"></rect>
+      <circle cx="0" cy="54" r="3" fill="#161616"></circle>
+      <circle cx="-64" cy="-52" r="14" fill="#ffe156" stroke="#161616" stroke-width="4.5"></circle>
+    </g>
+  <rect x="18" y="18" width="58" height="28" rx="14" fill="#ffffff" stroke="#161616" stroke-width="3"></rect>
+  <text x="47" y="37" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#161616">#30</text>
+</svg>
